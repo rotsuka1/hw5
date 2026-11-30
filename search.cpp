@@ -8,11 +8,11 @@
 
 namespace
 {
-  constexpr int BASE_BATCH = 1000;
-  constexpr int MAX_BATCH = 2000;
+  constexpr int BASE_BATCH = 2000;
+  constexpr int MAX_BATCH = 5000;
 
-  constexpr int SIGNAL_WEIGHT = 100;
-  constexpr int MAX_SIGNAL_BONUS = 10000;
+  constexpr int SIGNAL_WEIGHT = 1000;
+  constexpr int MAX_SIGNAL_BONUS = 100000;
 }
 
 Search::Search(Mothership &mothership)
